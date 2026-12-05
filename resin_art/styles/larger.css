@@ -1,0 +1,30 @@
+
+/* Larger screen layouts */
+
+@media screen and (min-width: 960px) {
+
+    .gallery-controls {
+        grid-template-columns: 1.5fr 1fr auto;
+        align-items: end;
+    }
+
+    .attributions-content {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        align-items: start;
+    }
+
+    .attribution-group:first-child {
+        grid-column: 1 / -1;
+    }
+
+    .guide-hero {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+    .gallery-hero {
+        padding-top: 90px;
+        padding-bottom: 90px;
+    }
+
+}
