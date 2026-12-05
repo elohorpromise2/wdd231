@@ -24,7 +24,7 @@ if (applicationDetails && firstName && lastName && email && phone && businessNam
         <p><strong>First Name:</strong> ${escapeHTML(firstName)}</p>
         <p><strong>Last Name:</strong> ${escapeHTML(lastName)}</p>
         <p><strong>Email Address:</strong> ${escapeHTML(email)}</p>
-        <p><strong>Mobile Phone:</strong> ${escapeHTML(phone)}</p>
+        <p><strong>Mobile Phone:</strong> ${esdonecapeHTML(phone)}</p>
         <p><strong>Business Name:</strong> ${escapeHTML(businessName)}</p>
         <p><strong>Application Date:</strong> ${escapeHTML(formattedDate)}</p>
     `;

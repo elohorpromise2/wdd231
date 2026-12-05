@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description"
+        content="View your submitted Resin Art Studio interest form information.">
+
+    <meta name="author" content="Promise Elohor">
+    <meta name="theme-color" content="#24476B">
+
+    <title>Form Submission | Resin Art Studio</title>
+
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/resin-art.css">
+
+    <script type="module" src="scripts/form-action.js"></script>
+</head>
+
+<body>
+
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a class="brand" href="index.html" aria-label="Resin Art Studio home">
+                <img
+                    class="brand-logo"
+                    src="images/resin-art-emblem-v2.webp"
+                    alt="">
+                <span class="brand-name">Resin Art Studio</span>
+            </a>
+
+            <button class="nav-toggle"
+                id="menu-button"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="primary-nav">
+
+                <span></span>
+                <span></span>
+                <span></span>
+
+            </button>
+
+            <nav class="site-nav" id="primary-nav" aria-label="Main navigation">
+                <a href="index.html">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="guide.html">Beginner's Guide</a>
+            </nav>
+
+        </div>
+
+    </header>
+
+    <main id="main" class="form-result-page">
+
+        <section class="form-result-card">
+
+            <p class="eyebrow">THANK YOU FOR SHARING</p>
+
+            <h1>Thank You for Your Interest!</h1>
+
+            <p>
+                Your information has been received. Here is a summary
+                of the details you submitted.
+            </p>
+
+            <div id="submission-details" aria-live="polite">
+                <p>Loading your submission details...</p>
+            </div>
+
+            <div class="form-result-actions">
+
+                <a class="button button-primary" href="index.html">
+                    Return Home
+                </a>
+
+                <a class="button button-outline result-outline-button"
+                    href="gallery.html">
+                    Explore the Gallery
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <div class="footer-container">
+
+            <div>
+                <h2>Resin Art Studio</h2>
+                <p>Creativity, colour, and artistic expression.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="index.html">Home</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="guide.html">Beginner's Guide</a>
+                <a href="attributions.html">Attributions</a>
+                <a href="https://www.loom.com/share/0ea2dbdbc8d547e7a1f836602b1c08ed">Video demonstration</a>
+
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            &copy; <span id="copyright-year">2026</span>
+            Resin Art Studio. All rights reserved.
+        </p>
+
+    </footer>
+
+</body>
+</html>
